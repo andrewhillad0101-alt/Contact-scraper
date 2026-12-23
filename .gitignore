@@ -1,0 +1,5 @@
+*.db
+*.csv
+.venv/
+__pycache__/
+companies.txt
