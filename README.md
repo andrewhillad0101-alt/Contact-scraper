@@ -1,6 +1,3 @@
-# Contact-scraper
-Python tool that collects published business contacts from company websites and exports them to CSV.
-
 # Contact Scraper
 
 A small Python tool that collects published business contacts (emails, phone numbers and social links) from a list of company websites and exports them to CSV.
